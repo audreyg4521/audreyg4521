@@ -5,7 +5,7 @@
 
 ## About Me
 
-I am studying Finance and Business Analytics and Information Management at Purdue University. I am interested in business development, strategic decision-making, and leveraging finance and technology to solve business problems. Through my coursework and internship experiences, I have developed skills in financial modeling, data analysis, and business intelligence. I enjoy applying these skills to real-world business challenges.
+I am studying Finance and Business Analytics and Information Management at Purdue University. I am interested in business development, strategic decision-making, and leveraging finance and technology to solve business problems. Through my coursework and internship experiences, I have developed skills in financial modeling, data analysis, and business intelligence. I enjoy applying these skills to solve problems.
 
 ## Education
 
